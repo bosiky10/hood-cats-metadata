@@ -1,0 +1,31 @@
+{
+  "name": "Hood Cat #7",
+  "description": "From the deep green forest comes a chestnut Hood Cat with lime eyes and leaf scarf. Hood Cats: 555 outlaws, zero sales pause.",
+  "image": "https://bosiky10.github.io/hood-cats-metadata/images/7.jpg",
+  "attributes": [
+    {
+      "trait_type": "Fur",
+      "value": "Chestnut"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lime"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Leaf Scarf"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Aurora Aura"
+    },
+    {
+      "trait_type": "Frame",
+      "value": "Aurora Double"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    }
+  ]
+}
