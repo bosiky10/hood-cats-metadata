@@ -1,0 +1,31 @@
+{
+  "name": "Hood Cat #4",
+  "description": "A ginger white Hood Cat with green glow eyes and leaf clasp, roaming the emerald forest of Robinhood Chain. One of 555 hooded outlaws \u2014 no sales pause, no tricks, just cats.",
+  "image": "https://bosiky10.github.io/hood-cats-metadata/images/4.jpg",
+  "attributes": [
+    {
+      "trait_type": "Fur",
+      "value": "Ginger White"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Green Glow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Leaf Clasp"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Aurora Aura"
+    },
+    {
+      "trait_type": "Frame",
+      "value": "Aurora Double"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    }
+  ]
+}

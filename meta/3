@@ -1,0 +1,31 @@
+{
+  "name": "Hood Cat #3",
+  "description": "From the deep green forest comes a rust red tabby Hood Cat with green glow eyes and leather collar. Hood Cats: 555 outlaws, zero sales pause.",
+  "image": "https://bosiky10.github.io/hood-cats-metadata/images/3.jpg",
+  "attributes": [
+    {
+      "trait_type": "Fur",
+      "value": "Rust Red Tabby"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Green Glow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Leather Collar"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Violet Dusk"
+    },
+    {
+      "trait_type": "Frame",
+      "value": "Violet Line"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

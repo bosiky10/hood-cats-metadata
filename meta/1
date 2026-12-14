@@ -1,0 +1,31 @@
+{
+  "name": "Hood Cat #1",
+  "description": "Meet a blush cream Hood Cat: blue eyes, cherry blossom, and a feather in the hood. Part of the 555-strong Hood Cats crew on Robinhood Chain.",
+  "image": "https://bosiky10.github.io/hood-cats-metadata/images/1.jpg",
+  "attributes": [
+    {
+      "trait_type": "Fur",
+      "value": "Blush Cream"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cherry Blossom"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Violet Dusk"
+    },
+    {
+      "trait_type": "Frame",
+      "value": "Violet Line"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

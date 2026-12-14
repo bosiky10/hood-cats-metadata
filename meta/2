@@ -1,0 +1,27 @@
+{
+  "name": "Hood Cat #2",
+  "description": "This rose cream Hood Cat wears hood rose and watches the forest with green eyes. 1 of 555 on Robinhood Chain.",
+  "image": "https://bosiky10.github.io/hood-cats-metadata/images/2.jpg",
+  "attributes": [
+    {
+      "trait_type": "Fur",
+      "value": "Rose Cream"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Hood Rose"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ember Glow"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

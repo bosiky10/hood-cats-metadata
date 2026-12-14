@@ -1,0 +1,27 @@
+{
+  "name": "Hood Cat #6",
+  "description": "This rust red tabby Hood Cat wears leather collar and watches the forest with green glow eyes. 1 of 555 on Robinhood Chain.",
+  "image": "https://bosiky10.github.io/hood-cats-metadata/images/6.jpg",
+  "attributes": [
+    {
+      "trait_type": "Fur",
+      "value": "Rust Red Tabby"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Green Glow"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Leather Collar"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ember Glow"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

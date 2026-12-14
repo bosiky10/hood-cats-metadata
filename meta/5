@@ -1,0 +1,27 @@
+{
+  "name": "Hood Cat #5",
+  "description": "Meet a biscuit tabby Hood Cat: sapphire eyes, satchel strap, and a feather in the hood. Part of the 555-strong Hood Cats crew on Robinhood Chain.",
+  "image": "https://bosiky10.github.io/hood-cats-metadata/images/5.jpg",
+  "attributes": [
+    {
+      "trait_type": "Fur",
+      "value": "Biscuit Tabby"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sapphire"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Satchel Strap"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ember Glow"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}
