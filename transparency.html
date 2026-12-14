@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hood Cats: Emerald Outlaws — Transparency</title>
+<meta name="description" content="Live on-chain transparency for Hood Cats: Emerald Outlaws (555 NFTs, Robinhood Chain). Minted supply, holders, and contract — read directly from the chain in your browser.">
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1512;color:#e8f5ee;margin:0;padding:24px;line-height:1.55}
+  main{max-width:760px;margin:0 auto}
+  h1{font-size:28px;margin:0 0 4px} .sub{color:#9fc7ae;margin:0 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+  .card{background:#12241b;border:1px solid #1f4030;border-radius:12px;padding:16px}
+  .num{font-size:30px;font-weight:700;color:#3ddc84} .lbl{color:#9fc7ae;font-size:13px}
+  .bar{height:14px;background:#1f4030;border-radius:7px;overflow:hidden;margin:8px 0 4px}
+  .bar>div{height:100%;background:#3ddc84;width:0;transition:width .6s}
+  a{color:#3ddc84} code{word-break:break-all;background:#12241b;padding:2px 6px;border-radius:6px}
+  table{width:100%;border-collapse:collapse;margin:12px 0} td,th{border-bottom:1px solid #1f4030;padding:8px;text-align:left;font-size:14px}
+  .note{color:#9fc7ae;font-size:13px} .err{color:#ff9c9c}
+</style>
+</head>
+<body>
+<main>
+  <h1>🐱 Hood Cats: Emerald Outlaws — Transparency</h1>
+  <p class="sub">555 emerald outlaw cats on Robinhood Chain. Every number on this page is read live from the contract in your browser — no screenshots, no trust required.</p>
+
+  <div class="grid">
+    <div class="card"><div class="num" id="minted">…</div><div class="lbl">minted of 555</div></div>
+    <div class="card"><div class="num" id="holders">…</div><div class="lbl">holder wallets</div></div>
+    <div class="card"><div class="num">0.001 ETH</div><div class="lbl">public mint · max 5/wallet</div></div>
+    <div class="card"><div class="num">31 Dec 2026</div><div class="lbl">mint closes 23:59 WIB</div></div>
+  </div>
+  <div class="bar"><div id="barfill"></div></div>
+  <p class="note" id="pct"></p>
+
+  <h2>Honest breakdown</h2>
+  <p>Of the minted cats, <strong>#2–#6 are creator giveaway stock</strong> (disclosed, not fake sales):
+  #2, #3 and #4 go to the free Gleam giveaway winners; #5 and #6 are reserved for a host collab.
+  Every other mint is a real public buyer. No wash trading, no bait offers, no sales pause.</p>
+
+  <h2>Minted cats &amp; current holders</h2>
+  <table><thead><tr><th>Token</th><th>Holder</th><th>Note</th></tr></thead><tbody id="rows"><tr><td colspan="3">Reading chain…</td></tr></tbody></table>
+
+  <h2>Verify it yourself</h2>
+  <p>Contract: <code>0xDEd48280568521184f0E506B78757b4Cc2455E7F</code> (Robinhood Chain, chain ID 4663)<br>
+  Explorer: <a href="https://robinhoodchain.blockscout.com/token/0xDEd48280568521184f0E506B78757b4Cc2455E7F">Blockscout token page</a> ·
+  Mint: <a href="https://opensea.io/collection/hood-cats-678984353/overview">OpenSea</a> ·
+  Free giveaway: <a href="https://gleam.io/t5O2Q/hood-cats-emerald-outlaws-win-1-of-3-free-nfts">Gleam (3 winners, ends 21 Dec)</a> ·
+  Discord: <a href="https://discord.gg/S2aEmGNch">discord.gg/S2aEmGNch</a></p>
+  <p class="note">Independent creator project, promoted with AI assistance. Artwork is AI-assisted. Metadata for unminted tokens is intentionally not published (anti-snipe); each cat reveals instantly when minted. DYOR — no profit is promised.</p>
+  <p class="note" id="status"></p>
+</main>
+<script>
+const RPC='https://rpc.mainnet.chain.robinhood.com';
+const CONTRACT='0xDEd48280568521184f0E506B78757b4Cc2455E7F';
+const CREATOR='0xa3275227dd6349c58870097b6d33a26fda6ad452';
+async function call(data){
+  const r=await fetch(RPC,{method:'POST',headers:{'content-type':'application/json'},
+    body:JSON.stringify({jsonrpc:'2.0',id:1,method:'eth_call',params:[{to:CONTRACT,data},'latest']})});
+  const j=await r.json(); if(j.error) throw new Error(j.error.message); return j.result;
+}
+const pad=n=>n.toString(16).padStart(64,'0');
+(async()=>{
+  try{
+    const ts=parseInt(await call('0x18160ddd'),16); // totalSupply()
+    document.getElementById('minted').textContent=ts;
+    document.getElementById('barfill').style.width=(ts/555*100)+'%';
+    document.getElementById('pct').textContent=(ts/555*100).toFixed(1)+'% minted · '+(555-ts)+' remaining';
+    const rows=[]; const holders=new Set();
+    for(let i=1;i<=ts;i++){
+      const res=await call('0x6352211e'+pad(i)); // ownerOf(i)
+      const owner='0x'+res.slice(-40); holders.add(owner.toLowerCase());
+      const note=owner.toLowerCase()===CREATOR?'creator giveaway stock (disclosed)':'public buyer';
+      rows.push(`<tr><td>#${i}</td><td><a href="https://robinhoodchain.blockscout.com/address/${owner}">${owner.slice(0,6)}…${owner.slice(-4)}</a></td><td>${note}</td></tr>`);
+    }
+    document.getElementById('holders').textContent=holders.size;
+    document.getElementById('rows').innerHTML=rows.join('');
+    document.getElementById('status').textContent='Live data read '+new Date().toLocaleString()+' via public Robinhood Chain RPC.';
+  }catch(e){
+    document.getElementById('status').innerHTML='<span class="err">Live read failed ('+e.message+'). Check the Blockscout link above instead.</span>';
+  }
+})();
+</script>
+</body>
+</html>
