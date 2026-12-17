@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hood Cats Market — Emerald Outlaws | Mint 0.0005 ETH</title>
+<meta name="description" content="Hood Cats: Emerald Outlaws market page. 555 NFTs on Robinhood Chain, public mint 0.0005 ETH on OpenSea, max 10 per wallet, closes Dec 31, 2026. 7/555 minted. Free Gleam giveaway ends Dec 21.">
+<link rel="canonical" href="https://hoodcats.my.id/market.html">
+<meta property="og:title" content="Hood Cats Market — Emerald Outlaws">
+<meta property="og:description" content="Mint 0.0005 ETH on OpenSea. 7/555 minted. Free Gleam giveaway until Dec 21, 2026.">
+<meta property="og:image" content="https://bosiky10.github.io/hood-cats-metadata/images/7.jpg">
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#06130d;color:#e8f5ee}
+.wrap{max-width:960px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:2rem;margin:.2em 0}.gold{color:#f2c94c}.muted{color:#9fc7ae}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+a.btn{background:#0e5c38;color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:600}
+a.btn.alt{background:#123324;border:1px solid #1f6b45}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:20px}
+.card{background:#0b2016;border:1px solid #17452c;border-radius:12px;overflow:hidden}
+.card img{width:100%;display:block;aspect-ratio:1;object-fit:cover}
+.card .b{padding:10px 12px}.card a{color:#7be0a8}
+.badge{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.75rem;background:#123324}
+.leg{color:#f2c94c}.unc{color:#c9a7eb}.com{color:#7be0a8}
+footer{margin-top:32px;font-size:.85rem;color:#9fc7ae}
+</style>
+</head>
+<body><div class="wrap">
+<p class="muted">HOOD CATS: EMERALD OUTLAWS · ROBINHOOD CHAIN</p>
+<h1>The Emerald <span class="gold">Market</span></h1>
+<p>555 dark-anime hooded cats. Public mint <b>0.0005 ETH</b>, max 10 per wallet, no allowlist, closes <b>Dec 31, 2026</b>. Currently <b>7/555 minted</b>, 548 left. This page never asks you to connect a wallet or sign anything — minting happens on OpenSea.</p>
+<div class="btns">
+<a class="btn" href="https://opensea.io/collection/hood-cats-678984353/overview">Mint on OpenSea — 0.0005 ETH</a>
+<a class="btn alt" href="https://aitonft.io/collection/hood-cats-emerald-outlaws">View on AItoNFT</a>
+<a class="btn alt" href="https://gleam.io/t5O2Q/hood-cats-emerald-outlaws-win-1-of-3-free-nfts">Free Gleam Giveaway (ends Dec 21)</a>
+<a class="btn alt" href="https://discord.gg/S2aEmGNch">Join Discord</a>
+</div>
+<h2>Minted so far (7)</h2>
+<div class="grid" id="grid"></div>
+<footer>
+<p>Contract: 0xDEd48280568521184f0E506B78757b4Cc2455E7F · <a href="https://hoodcats.my.id" style="color:#7be0a8">hoodcats.my.id</a></p>
+<p>DYOR, not financial advice. No profit is promised. Rarity: Common (emerald), Uncommon (violet), Rare (sapphire), Legendary (gold). No Rare has minted yet.</p>
+</footer>
+</div>
+<script>
+var cats=[{id:1,r:"Uncommon",c:"unc"},{id:2,r:"Common",c:"com"},{id:3,r:"Uncommon",c:"unc"},{id:4,r:"Legendary",c:"leg"},{id:5,r:"Common",c:"com"},{id:6,r:"Common",c:"com"},{id:7,r:"Legendary",c:"leg"}];
+document.getElementById("grid").innerHTML=cats.map(function(x){
+return '<div class="card"><img loading="lazy" alt="Hood Cat #'+x.id+'" src="https://bosiky10.github.io/hood-cats-metadata/images/'+x.id+'.jpg"><div class="b"><b>Hood Cat #'+x.id+'/555</b> <span class="badge '+x.c+'">'+x.r+'</span><br><a href="https://opensea.io/collection/hood-cats-678984353/overview">View collection on OpenSea</a></div></div>';
+}).join("");
+</script>
+</body></html>
